@@ -6,7 +6,7 @@
 /*   By: vaperron <vaperron@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/09 22:29:57 by vaperron          #+#    #+#             */
-/*   Updated: 2026/11/09 22:40:43 by vaperron         ###   ########.fr       */
+/*   Updated: 2026/11/19 18:43:58 by vaperron         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,4 +24,4 @@ int main (int argc, char **argv)
 		strategy = mode_selector(argv[1]); //adaptativo por defecto, pero cambia si especificado 
 		
 	}
-}
+}	
